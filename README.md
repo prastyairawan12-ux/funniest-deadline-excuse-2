@@ -8,6 +8,11 @@ The funniest excuse a human gives for missing a deadline, in one line of at most
 
 > Sorry, I was stuck in the lift for two hours with a man explaining crypto to me.
 
+## How it works
+
+`main.py` holds the line and writes it to `/output/entry.txt` when run.
+Nothing else is needed: no arguments, no network, no extra files.
+
 ## Run it
 
 ```sh
